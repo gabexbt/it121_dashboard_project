@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "database": "Ch06_ConstructCo",
+    "description": "Construction company project assignment database",
+    "version": "1.0.0"
+  },
+  "employees": [
+    { "emp_num": 101, "emp_lname": "News",        "emp_fname": "John",     "emp_initial": "G", "emp_hiredate": "2000-11-08", "job_code": 502 },
+    { "emp_num": 102, "emp_lname": "Senior",      "emp_fname": "David",    "emp_initial": "H", "emp_hiredate": "1989-07-12", "job_code": 501 },
+    { "emp_num": 103, "emp_lname": "Arbough",     "emp_fname": "June",     "emp_initial": "E", "emp_hiredate": "1997-12-01", "job_code": 503 },
+    { "emp_num": 104, "emp_lname": "Ramoras",     "emp_fname": "Anne",     "emp_initial": "K", "emp_hiredate": "1988-11-15", "job_code": 501 },
+    { "emp_num": 105, "emp_lname": "Johnson",     "emp_fname": "Alice",    "emp_initial": "K", "emp_hiredate": "1994-02-01", "job_code": 502 },
+    { "emp_num": 106, "emp_lname": "Smithfield",  "emp_fname": "William",  "emp_initial": "",  "emp_hiredate": "2005-06-22", "job_code": 500 },
+    { "emp_num": 107, "emp_lname": "Alonzo",      "emp_fname": "Maria",    "emp_initial": "D", "emp_hiredate": "1994-10-10", "job_code": 500 },
+    { "emp_num": 108, "emp_lname": "Washington",  "emp_fname": "Ralph",    "emp_initial": "B", "emp_hiredate": "1989-08-22", "job_code": 501 },
+    { "emp_num": 109, "emp_lname": "Smith",       "emp_fname": "Larry",    "emp_initial": "W", "emp_hiredate": "1999-07-18", "job_code": 501 },
+    { "emp_num": 110, "emp_lname": "Olenko",      "emp_fname": "Gerald",   "emp_initial": "A", "emp_hiredate": "1996-12-11", "job_code": 505 },
+    { "emp_num": 111, "emp_lname": "Wabash",      "emp_fname": "Geoff",    "emp_initial": "B", "emp_hiredate": "1989-04-04", "job_code": 506 },
+    { "emp_num": 112, "emp_lname": "Smithson",    "emp_fname": "Darlene",  "emp_initial": "M", "emp_hiredate": "1995-10-23", "job_code": 507 },
+    { "emp_num": 113, "emp_lname": "Joenbrood",   "emp_fname": "Delbert",  "emp_initial": "K", "emp_hiredate": "1994-11-15", "job_code": 508 },
+    { "emp_num": 114, "emp_lname": "Jones",       "emp_fname": "Annelise", "emp_initial": "",  "emp_hiredate": "1991-08-20", "job_code": 508 },
+    { "emp_num": 115, "emp_lname": "Bawangi",     "emp_fname": "Travis",   "emp_initial": "B", "emp_hiredate": "1990-01-25", "job_code": 501 },
+    { "emp_num": 116, "emp_lname": "Pratt",       "emp_fname": "Gerald",   "emp_initial": "L", "emp_hiredate": "1995-03-05", "job_code": 510 },
+    { "emp_num": 117, "emp_lname": "Williamson",  "emp_fname": "Angie",    "emp_initial": "H", "emp_hiredate": "1994-06-19", "job_code": 509 },
+    { "emp_num": 118, "emp_lname": "Frommer",     "emp_fname": "James",    "emp_initial": "J", "emp_hiredate": "2006-01-04", "job_code": 510 }
+  ],
+  "jobs": [
+    { "job_code": 500, "job_description": "Programmer",             "job_chg_hour": 35.75 },
+    { "job_code": 501, "job_description": "Systems Analyst",        "job_chg_hour": 96.75 },
+    { "job_code": 502, "job_description": "Database Designer",      "job_chg_hour": 105.00 },
+    { "job_code": 503, "job_description": "Electrical Engineer",    "job_chg_hour": 84.50 },
+    { "job_code": 504, "job_description": "Mechanical Engineer",    "job_chg_hour": 67.90 },
+    { "job_code": 505, "job_description": "Civil Engineer",         "job_chg_hour": 55.78 },
+    { "job_code": 506, "job_description": "Clerical Support",       "job_chg_hour": 26.87 },
+    { "job_code": 507, "job_description": "DSS Analyst",            "job_chg_hour": 45.95 },
+    { "job_code": 508, "job_description": "Applications Designer",  "job_chg_hour": 48.10 },
+    { "job_code": 509, "job_description": "Bio Technician",         "job_chg_hour": 34.55 },
+    { "job_code": 510, "job_description": "General Support",        "job_chg_hour": 18.36 }
+  ],
+  "projects": [
+    { "proj_num": 15, "proj_name": "Evergreen",    "emp_num": 105 },
+    { "proj_num": 18, "proj_name": "Amber Wave",   "emp_num": 104 },
+    { "proj_num": 22, "proj_name": "Rolling Tide", "emp_num": 113 },
+    { "proj_num": 25, "proj_name": "Starflight",   "emp_num": 101 }
+  ],
+  "assignments": [
+    { "assign_num": 1001, "assign_date": "2014-03-04", "proj_num": 15, "emp_num": 103, "assign_hours": 2.6, "assign_chg_hour": 84.50,  "assign_charge": 219.70 },
+    { "assign_num": 1002, "assign_date": "2014-03-04", "proj_num": 18, "emp_num": 118, "assign_hours": 1.4, "assign_chg_hour": 18.36,  "assign_charge": 25.70  },
+    { "assign_num": 1003, "assign_date": "2014-03-05", "proj_num": 15, "emp_num": 101, "assign_hours": 3.6, "assign_chg_hour": 105.00, "assign_charge": 378.00 },
+    { "assign_num": 1004, "assign_date": "2014-03-05", "proj_num": 22, "emp_num": 113, "assign_hours": 2.5, "assign_chg_hour": 48.10,  "assign_charge": 120.25 },
+    { "assign_num": 1005, "assign_date": "2014-03-05", "proj_num": 15, "emp_num": 103, "assign_hours": 1.9, "assign_chg_hour": 84.50,  "assign_charge": 160.55 },
+    { "assign_num": 1006, "assign_date": "2014-03-05", "proj_num": 25, "emp_num": 115, "assign_hours": 4.2, "assign_chg_hour": 96.75,  "assign_charge": 406.35 },
+    { "assign_num": 1007, "assign_date": "2014-03-05", "proj_num": 22, "emp_num": 105, "assign_hours": 5.2, "assign_chg_hour": 105.00, "assign_charge": 546.00 },
+    { "assign_num": 1008, "assign_date": "2014-03-05", "proj_num": 25, "emp_num": 101, "assign_hours": 1.7, "assign_chg_hour": 105.00, "assign_charge": 178.50 },
+    { "assign_num": 1009, "assign_date": "2014-03-05", "proj_num": 15, "emp_num": 105, "assign_hours": 2.0, "assign_chg_hour": 105.00, "assign_charge": 210.00 },
+    { "assign_num": 1010, "assign_date": "2014-03-06", "proj_num": 15, "emp_num": 102, "assign_hours": 3.8, "assign_chg_hour": 96.75,  "assign_charge": 367.65 },
+    { "assign_num": 1011, "assign_date": "2014-03-06", "proj_num": 22, "emp_num": 104, "assign_hours": 2.6, "assign_chg_hour": 96.75,  "assign_charge": 251.55 },
+    { "assign_num": 1012, "assign_date": "2014-03-06", "proj_num": 15, "emp_num": 101, "assign_hours": 2.3, "assign_chg_hour": 105.00, "assign_charge": 241.50 },
+    { "assign_num": 1013, "assign_date": "2014-03-06", "proj_num": 25, "emp_num": 114, "assign_hours": 1.8, "assign_chg_hour": 48.10,  "assign_charge": 86.58  },
+    { "assign_num": 1014, "assign_date": "2014-03-06", "proj_num": 22, "emp_num": 111, "assign_hours": 4.0, "assign_chg_hour": 26.87,  "assign_charge": 107.48 },
+    { "assign_num": 1015, "assign_date": "2014-03-06", "proj_num": 25, "emp_num": 114, "assign_hours": 3.4, "assign_chg_hour": 48.10,  "assign_charge": 163.54 },
+    { "assign_num": 1016, "assign_date": "2014-03-06", "proj_num": 18, "emp_num": 112, "assign_hours": 1.2, "assign_chg_hour": 45.95,  "assign_charge": 55.14  },
+    { "assign_num": 1017, "assign_date": "2014-03-06", "proj_num": 18, "emp_num": 118, "assign_hours": 2.0, "assign_chg_hour": 18.36,  "assign_charge": 36.72  },
+    { "assign_num": 1018, "assign_date": "2014-03-06", "proj_num": 18, "emp_num": 104, "assign_hours": 2.6, "assign_chg_hour": 96.75,  "assign_charge": 251.55 },
+    { "assign_num": 1019, "assign_date": "2014-03-06", "proj_num": 15, "emp_num": 103, "assign_hours": 3.0, "assign_chg_hour": 84.50,  "assign_charge": 253.50 },
+    { "assign_num": 1020, "assign_date": "2014-03-07", "proj_num": 22, "emp_num": 105, "assign_hours": 2.7, "assign_chg_hour": 105.00, "assign_charge": 283.50 },
+    { "assign_num": 1021, "assign_date": "2014-03-08", "proj_num": 25, "emp_num": 108, "assign_hours": 4.2, "assign_chg_hour": 96.75,  "assign_charge": 406.35 }
+  ]
+}
